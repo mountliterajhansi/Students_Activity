@@ -41,7 +41,7 @@ body {
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
-    gap: 8px;
+    gap: 6px;
     border: 1px solid rgba(0, 0, 0, 0.11);
 }
 
@@ -61,6 +61,7 @@ body {
     .flipbook{
         width:95vw;
         height:70vh;
+		pedding:5px;
     }
 
 }
@@ -74,6 +75,7 @@ body {
     .flipbook{
         width:98vw;
         height:78vh;
+		pedding:5px;
     }
 
     .page small{
@@ -91,6 +93,7 @@ body {
     .flipbook{
         width:100vw;
         height:82vh;
+		pedding:5px;
     }
 
     .page{
